@@ -11,6 +11,16 @@
 | [`impact-claim-check`](impact-claim-check/SKILL.md) | 성과 서술문·성과 보고 | 주장–근거 대응표(외부 확인 가능/불가·직접 수혜 반영·외부요인) | 성과 문장이 근거 범위를 넘는가 |
 | [`eval-report-skeleton`](eval-report-skeleton/SKILL.md) | 위 다섯 결과 | 평가보고서 골격(md) — 판정마다 근거 문장 자리 | 판정이 어느 근거에서 나왔는지 따라갈 수 있는가 |
 
+## 성과 수치 비교
+
+보고서 표와 요약에서 **같은 지표 두 값**을 [입력 예제](impact-claim-check/examples/development.csv)처럼 전사한 뒤 실행합니다. Python 3.10 이상에서 추가 설치가 필요 없습니다.
+
+```sh
+python3 impact-claim-check/scripts/compare.py impact-claim-check/examples/evaluation.csv
+```
+
+[시험 결과와 사용법](docs/numeric-check.md) · [실제 사업 검토에서 발견한 문제](docs/field-test-20261122.md)
+
 ## 언제 쓰면 좋은가
 
 사업설명자료를 처음 읽을 때는 `program-logic-check`, 성과지표 표가 있으면 `indicator-audit`, 예산표의 증감 설명이 필요하면 `budget-trend-read`부터 시작하세요. 여섯 개를 모두 돌릴 필요는 없습니다. 여러 검토 결과를 모아 보고서 초안을 만들 때 `eval-report-skeleton`으로 넘어갑니다.
