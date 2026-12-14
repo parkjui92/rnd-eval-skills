@@ -93,3 +93,5 @@ description: 정부 R&D 사업의 성과 서술문(성과보고·자체평가서
 - [ ] 매출·고용·수출 주장마다 직접 수혜 분리 여부를 물었나
 - [ ] 평가·실적이 이 사업 것인지(선행사업·다른 부처 몫이 아닌지) 확인했나
 - [ ] 표와 서술, 누적과 연도 합의 수치를 맞춰 봤나(4절)
+
+[비교군 유무에 따른 합성 판정 두 건](https://github.com/parkjui92/policy-did/blob/main/examples/evaluation-pair.json)을 내려받아 이 스킬 폴더에서 `python3 scripts/review_effect.py evaluation-pair.json`으로 검토표를 만든다. 실제 입력은 현재 설계의 evaluation.json이다. 설계·자료 해시가 현재 분석과 일치하는지 확인하고 추정 보류는 효과 0과 구별한다. 연구자가 가정, 반례와 보류 사유를 기록하기 전에는 인과 표현을 확정하지 않는다.
